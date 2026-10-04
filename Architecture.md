@@ -10,10 +10,10 @@ flowchart LR
     Q[TransferQueue<br/>normal file transfers]
     P[DeviceProtocolEngine<br/>protocol/device validation]
     R[Rs232ApiClient<br/>raw serial API client]
-    W --> D
-    W --> A
-    W --> Q --> A
-    W --> P --> R
+    W <--> D
+    W <--> A
+    W <--> Q <--> A
+    W <--> P <--> R
   end
 
   subgraph BOUNDARY[Network boundary]
@@ -33,18 +33,19 @@ flowchart LR
     NVS[NVS<br/>device, auth, Wi-Fi settings]
     RTC[PCF8523 RTC / system clock]
     LED[NeoPixel status / identify]
-    H --> SD --> CRC
-    H --> UART
-    H --> OTA
-    H --> NVS
-    H --> RTC
-    H --> LED
-    H --> NET
+    H <--> SD <--> CRC
+    H <--> UART
+    H <--> OTA
+    H <--> NVS
+    H <--> RTC
+    H <--> LED
+    H <--> NET
   end
 
-  D -. discovers .-> MDNS -. advertised by .-> NET
-  A --> HTTP --> H
-  R --> HTTP
+  D <-->|mDNS queries / responses| MDNS
+  MDNS <-->|advertisement / resolution| NET
+  A <--> HTTP <--> H
+  R <--> HTTP
 
   classDef windows fill:#dbeafe,stroke:#2563eb,color:#172554;
   classDef boundary fill:#fef3c7,stroke:#d97706,color:#78350f;
@@ -54,7 +55,7 @@ flowchart LR
   class H,NET,SD,CRC,UART,OTA,NVS,RTC,LED firmware;
 ```
 
-**Color key:** blue is Windows-side code and local client state; amber is the network boundary; green is firmware and device-owned state. The amber boundary is deliberately labeled as plain HTTP: it is not HTTPS, and the password feature does not add global request authorization at that boundary.
+**Color key:** blue is Windows-side code and local client state; amber is the network boundary; green is firmware and device-owned state. Bidirectional arrows show request/response, read/write, or status-feedback paths; single-direction arrows are reserved for the startup lifecycle diagram below. The amber boundary is deliberately labeled as plain HTTP: it is not HTTPS, and the password feature does not add global request authorization at that boundary.
 
 ## Firmware lifecycle
 
