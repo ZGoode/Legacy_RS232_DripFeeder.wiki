@@ -11,7 +11,7 @@ The configured target is an ESP32 Feather V2/Huzzah32 V2-class system with W5500
 | PCF8523 RTC | `0x68`; trusted-time path exists |
 | NeoPixel | data GPIO 0; status/identify behavior exists |
 
-| Device | Link | Guides |
+| Device | Product | Guides |
 |---|---|---|
 | Adafruit ESP32 V2 Feather | [Product](https://www.adafruit.com/product/5438) | [Guide](https://learn.adafruit.com/adafruit-esp32-feather-v2) |
 | Adafruit OLED Featherwing | [Product](https://www.adafruit.com/product/2900) | [Guide](https://learn.adafruit.com/adafruit-oled-featherwing) |
