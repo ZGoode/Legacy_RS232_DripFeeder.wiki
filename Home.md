@@ -14,7 +14,7 @@ FileLink is a prototype system for discovering and managing ESP32-based devices 
 |---|---|---|
 | Device discovery | CONFIRMED | mDNS service `_filelink._tcp.local.` |
 | Ethernet/Wi-Fi networking | CONFIRMED | Ethernet-first boot; Wi-Fi/provisioning fallback. |
-| SD storage and transfers | CONFIRMED | Streaming transfers with CRC32 checks. |
+| SD storage and transfers | CONFIRMED/could use throughput improvements | Streaming transfers with CRC32 checks. |
 | RS232 transport | CONFIRMED | Raw UART configuration/read/write through HTTP. |
 | OTA mechanics | CONFIRMED | Inactive OTA partition write, validation, boot selection, reboot. |
 | Multi-slot Wi-Fi selection | PARTIALLY IMPLEMENTED | Up to five slots can be stored; boot/fallback uses primary slot 0. |
