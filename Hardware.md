@@ -13,11 +13,11 @@ The configured target is an ESP32 Feather V2/Huzzah32 V2-class system with W5500
 
 | Device | Link | Guides |
 |---|---|---|
-| Adafruit ESP32 V2 Feather | https://www.adafruit.com/product/5438 | https://learn.adafruit.com/adafruit-esp32-feather-v2 |
-| Adafruit OLED Featherwing | https://www.adafruit.com/product/2900 | https://learn.adafruit.com/adafruit-oled-featherwing |
-| Adafruit Adalogger Featherwing | https://www.adafruit.com/product/2922 | --- |
-| Silicognition W5500 POE Featherwing | https://www.crowdsupply.com/silicognition/poe-featherwing | https://silicognition.com/Products/poe-featherwing/ |
-| ICL2323 3.3V compatible MAX232 drop-in | --- | --- |
+| Adafruit ESP32 V2 Feather | [Product](https://www.adafruit.com/product/5438) | [Guide](https://learn.adafruit.com/adafruit-esp32-feather-v2) |
+| Adafruit OLED Featherwing | [Product](https://www.adafruit.com/product/2900) | [Guide](https://learn.adafruit.com/adafruit-oled-featherwing) |
+| Adafruit Adalogger Featherwing | [Product](https://www.adafruit.com/product/2922) | — |
+| Silicognition W5500 POE Featherwing | [Product](https://www.crowdsupply.com/silicognition/poe-featherwing) | [Guide](https://silicognition.com/Products/poe-featherwing/) |
+| ICL2323 3.3V compatible MAX232 drop-in | — | — |
 
 W5500 and SD share an SPI bus. The W5500 MAC is read from a 24AA02E48 EEPROM over I2C. Hardware drivers/code paths are present for Ethernet, SD, RTC, NeoPixel, MAC EEPROM, and UART/RS232; physical validation was not supplied.
 
