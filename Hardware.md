@@ -12,7 +12,7 @@ The configured target is an ESP32 Feather V2/Huzzah32 V2-class system with W5500
 | NeoPixel | data GPIO 0; status/identify behavior exists |
 
 | Device | Link | Guides |
-|---|---|
+|---|---|---|
 | Adafruit ESP32 V2 Feather | https://www.adafruit.com/product/5438 | https://learn.adafruit.com/adafruit-esp32-feather-v2 |
 | Adafruit OLED Featherwing | https://www.adafruit.com/product/2900 | https://learn.adafruit.com/adafruit-oled-featherwing |
 | Adafruit Adalogger Featherwing | https://www.adafruit.com/product/2922 | --- |
